@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiệp Chúc Mừng Ngày 20/10 - Dành Cho Người Yêu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 25%, #fecfef 50%, #ff9a9e 75%, #fecfef 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 8s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .card {
+            background: linear-gradient(145deg, #ffffff, #fff8fc);
+            border-radius: 30px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+            padding: 50px;
+            max-width: 700px;
+            width: 90%;
+            text-align: center;
+            position: relative;
+            animation: cardFloat 5s ease-in-out infinite;
+            border: 4px solid transparent;
+            background-clip: padding-box;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 30px;
+            padding: 4px;
+            background: linear-gradient(45deg, #ff6b9d, #ff8fab, #ffa8c5, #ffb3d1, #ff6b9d);
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask-composite: exclude;
+            animation: borderRainbow 4s ease-in-out infinite;
+        }
+
+        @keyframes cardFloat {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            25% { transform: translateY(-10px) rotate(0.8deg); }
+            50% { transform: translateY(-20px) rotate(0deg); }
+            75% { transform: translateY(-10px) rotate(-0.8deg); }
+        }
+
+        @keyframes borderRainbow {
+            0%, 100% { opacity: 0.9; }
+            50% { opacity: 1; }
+        }
+
+        .romantic-elements {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .floating-heart {
+            position: absolute;
+            color: #ff6b9d;
+            font-size: 30px;
+            animation: heartFloat 6s linear infinite;
+            opacity: 0.9;
+        }
+
+        .floating-rose {
+            position: absolute;
+            color: #ff69b4;
+            font-size: 25px;
+            animation: roseFloat 5s ease-in-out infinite;
+        }
+
+        .floating-kiss {
+            position: absolute;
+            color: #ff1493;
+            font-size: 28px;
+            animation: kissFloat 4s linear infinite;
+        }
+
+        @keyframes heartFloat {
+            0% {
+                transform: translateY(100vh) rotate(0deg) scale(0.3);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.9;
+            }
+            85% {
+                opacity: 0.9;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg) scale(1.5);
+                opacity: 0;
+            }
+        }
+
+        @keyframes roseFloat {
+            0% {
+                transform: translateY(100vh) rotate(0deg) scale(0.5);
+                opacity: 0;
+            }
+            20% {
+                opacity: 0.8;
+            }
+            80% {
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(-100px) rotate(180deg) scale(1.3);
+                opacity: 0;
+            }
+        }
+
+        @keyframes kissFloat {
+            0% {
+                transform: translateY(100vh) rotate(0deg) scale(0.4);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.9;
+            }
+            90% {
+                opacity: 0.9;
+            }
+            100% {
+                transform: translateY(-100px) rotate(270deg) scale(1.4);
+                opacity: 0;
+            }
+        }
+
+        .title {
+            font-size: 3.5em;
+            background: linear-gradient(45deg, #ff6b9d, #ff8fab, #ffa8c5, #ffb3d1, #ff6b9d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            animation: titleGlow 3s ease-in-out infinite;
+            font-weight: bold;
+        }
+
+        @keyframes titleGlow {
+            0%, 100% { filter: brightness(1) saturate(1); }
+            50% { filter: brightness(1.4) saturate(1.3); }
+        }
+
+        .subtitle {
+            font-size: 1.5em;
+            color: #8e44ad;
+            margin-bottom: 40px;
+            font-style: italic;
+            font-weight: 600;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .message {
+            font-size: 1.2em;
+            line-height: 2;
+            color: #2c3e50;
+            margin-bottom: 40px;
+            text-align: left;
+            background: linear-gradient(45deg, #fff5f8, #ffeef5, #fff0f8);
+            padding: 35px;
+            border-radius: 25px;
+            border-left: 8px solid #ff6b9d;
+            box-shadow: 0 8px 25px rgba(255, 107, 157, 0.15);
+            position: relative;
+        }
+
+        .message::before {
+            content: '💕';
+            position: absolute;
+            top: -15px;
+            right: -15px;
+            font-size: 30px;
+            animation: iconBounce 2s ease-in-out infinite;
+        }
+
+        @keyframes iconBounce {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-8px) rotate(10deg); }
+        }
+
+        .wishes {
+            background: linear-gradient(135deg, #ff6b9d, #ff8fab, #ffa8c5, #ffb3d1);
+            padding: 30px;
+            border-radius: 25px;
+            margin: 30px 0;
+            color: white;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+            box-shadow: 0 10px 30px rgba(255, 107, 157, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .wishes::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            animation: shimmer 3s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .signature {
+            font-size: 1.5em;
+            color: #ff6b9d;
+            font-weight: bold;
+            margin-top: 40px;
+            animation: signaturePulse 2.5s ease-in-out infinite;
+        }
+
+        @keyframes signaturePulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .romantic-icons {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 40px;
+            animation: romanticRotate 5s linear infinite;
+        }
+
+        @keyframes romanticRotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .sparkles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        .sparkle {
+            position: absolute;
+            color: #ffd700;
+            font-size: 20px;
+            animation: sparkleTwinkle 3s ease-in-out infinite;
+        }
+
+        @keyframes sparkleTwinkle {
+            0%, 100% { opacity: 0; transform: scale(0.2) rotate(0deg); }
+            50% { opacity: 1; transform: scale(1.5) rotate(180deg); }
+        }
+
+        .button {
+            background: linear-gradient(45deg, #ff6b9d, #ff8fab, #ffa8c5, #ffb3d1);
+            color: white;
+            border: none;
+            padding: 20px 40px;
+            border-radius: 35px;
+            font-size: 1.3em;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: all 0.5s ease;
+            box-shadow: 0 10px 25px rgba(255, 107, 157, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transition: left 0.6s;
+        }
+
+        .button:hover::before {
+            left: 100%;
+        }
+
+        .button:hover {
+            transform: translateY(-8px) scale(1.08);
+            box-shadow: 0 15px 35px rgba(255, 107, 157, 0.7);
+        }
+
+        .button:active {
+            transform: translateY(-4px) scale(1.05);
+        }
+
+        .love-icon {
+            font-size: 2.5em;
+            margin: 0 15px;
+            animation: loveBounce 2.5s ease-in-out infinite;
+            cursor: pointer;
+        }
+
+        @keyframes loveBounce {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            25% { transform: translateY(-12px) rotate(5deg); }
+            50% { transform: translateY(-20px) rotate(0deg); }
+            75% { transform: translateY(-12px) rotate(-5deg); }
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 30px;
+                margin: 15px;
+            }
+            
+            .title {
+                font-size: 2.5em;
+            }
+            
+            .message {
+                font-size: 1.1em;
+                padding: 25px;
+            }
+            
+            .button {
+                padding: 18px 30px;
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="romantic-elements" id="romanticElements"></div>
+        <div class="sparkles" id="sparkles"></div>
+        
+        <div class="romantic-icons">💕</div>
+        
+        <h1 class="title">
+            <span class="love-icon">💕</span>
+            Chúc Mừng Ngày 20/10
+            <span class="love-icon">💕</span>
+        </h1>
+        <p class="subtitle">Dành tặng người yêu xinh đẹp của anh</p>
+        
+        <div class="message">
+            <p>Em yêu của anh!</p>
+            <br>
+            <p>Nhân ngày Phụ nữ Việt Nam 20/10, anh muốn gửi đến em những lời chúc tốt đẹp nhất. Em là người phụ nữ tuyệt vời nhất trong cuộc đời anh, là nguồn động lực và tình yêu vô bờ bến.</p>
+            <br>
+            <p>Anh chúc em luôn xinh đẹp, hạnh phúc và tràn đầy năng lượng. Em xứng đáng được yêu thương và trân trọng mỗi ngày, không chỉ riêng ngày 20/10. Cảm ơn em đã luôn là người yêu tuyệt vời nhất!</p>
+        </div>
+        
+        <div class="wishes">
+            🌸 Chúc em luôn rạng rỡ và tự tin! 🌸<br>
+            💖 Chúc em hạnh phúc và bình an! 💖<br>
+            🌺 Chúc em thành công trong mọi việc! 🌺<br>
+            ✨ Chúc em luôn được yêu thương! ✨<br>
+            💕 Chúc em có một ngày 20/10 thật ý nghĩa! 💕
+        </div>
+        
+        <p class="signature">
+            Với tất cả tình yêu thương,<br>
+            Anh yêu của em 
+            <span class="love-icon">💕</span>
+        </p>
+        
+        <button class="button" onclick="showRomanticLove()">Gửi tình yêu đến em yêu 💕</button>
+    </div>
+
+    <script>
+        // Tạo hiệu ứng trái tim bay
+        function createFloatingHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'floating-heart';
+            heart.innerHTML = ['💖', '💕', '💗', '💝', '💘', '💞'][Math.floor(Math.random() * 6)];
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+            heart.style.animationDelay = Math.random() * 2 + 's';
+            document.getElementById('romanticElements').appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 7000);
+        }
+
+        // Tạo hiệu ứng hoa hồng bay
+        function createFloatingRose() {
+            const rose = document.createElement('div');
+            rose.className = 'floating-rose';
+            rose.innerHTML = ['🌹', '🌺', '🌸', '🌻', '🌷'][Math.floor(Math.random() * 5)];
+            rose.style.left = Math.random() * 100 + '%';
+            rose.style.animationDuration = (Math.random() * 2 + 3) + 's';
+            rose.style.animationDelay = Math.random() * 1.5 + 's';
+            document.getElementById('romanticElements').appendChild(rose);
+            
+            setTimeout(() => {
+                rose.remove();
+            }, 6000);
+        }
+
+        // Tạo hiệu ứng nụ hôn bay
+        function createFloatingKiss() {
+            const kiss = document.createElement('div');
+            kiss.className = 'floating-kiss';
+            kiss.innerHTML = ['💋', '😘', '💏', '👄'][Math.floor(Math.random() * 4)];
+            kiss.style.left = Math.random() * 100 + '%';
+            kiss.style.animationDuration = (Math.random() * 2 + 3) + 's';
+            kiss.style.animationDelay = Math.random() * 1 + 's';
+            document.getElementById('romanticElements').appendChild(kiss);
+            
+            setTimeout(() => {
+                kiss.remove();
+            }, 5000);
+        }
+
+        // Tạo hiệu ứng sao lấp lánh
+        function createSparkle() {
+            const sparkle = document.createElement('div');
+            sparkle.className = 'sparkle';
+            sparkle.innerHTML = ['✨', '⭐', '🌟', '💫', '✨'][Math.floor(Math.random() * 5)];
+            sparkle.style.left = Math.random() * 100 + '%';
+            sparkle.style.top = Math.random() * 100 + '%';
+            sparkle.style.animationDelay = Math.random() * 2 + 's';
+            document.getElementById('sparkles').appendChild(sparkle);
+            
+            setTimeout(() => {
+                sparkle.remove();
+            }, 4000);
+        }
+
+        // Hiệu ứng khi click button
+        function showRomanticLove() {
+            // Tạo nhiều trái tim
+            for(let i = 0; i < 20; i++) {
+                setTimeout(() => createFloatingHeart(), i * 60);
+            }
+            
+            // Tạo nhiều hoa hồng
+            for(let i = 0; i < 15; i++) {
+                setTimeout(() => createFloatingRose(), i * 80);
+            }
+            
+            // Tạo nhiều nụ hôn
+            for(let i = 0; i < 12; i++) {
+                setTimeout(() => createFloatingKiss(), i * 100);
+            }
+            
+            // Tạo nhiều sao lấp lánh
+            for(let i = 0; i < 30; i++) {
+                setTimeout(() => createSparkle(), i * 50);
+            }
+            
+            // Hiệu ứng rung nhẹ cho card
+            const card = document.querySelector('.card');
+            card.style.animation = 'none';
+            card.offsetHeight; // Trigger reflow
+            card.style.animation = 'cardFloat 0.8s ease-in-out 5';
+        }
+
+        // Tạo hiệu ứng định kỳ
+        setInterval(createFloatingHeart, 3000);
+        setInterval(createFloatingRose, 2500);
+        setInterval(createFloatingKiss, 2000);
+        setInterval(createSparkle, 1500);
+
+        // Hiệu ứng khi load trang
+        window.addEventListener('load', function() {
+            setTimeout(() => {
+                for(let i = 0; i < 10; i++) {
+                    setTimeout(() => createFloatingHeart(), i * 120);
+                }
+                for(let i = 0; i < 8; i++) {
+                    setTimeout(() => createFloatingRose(), i * 150);
+                }
+                for(let i = 0; i < 6; i++) {
+                    setTimeout(() => createFloatingKiss(), i * 200);
+                }
+            }, 1000);
+        });
+
+        // Hiệu ứng hover cho card
+        const card = document.querySelector('.card');
+        card.addEventListener('mouseenter', function() {
+            this.style.transform = 'scale(1.04) rotate(1.5deg)';
+            this.style.transition = 'transform 0.5s ease';
+        });
+
+        card.addEventListener('mouseleave', function() {
+            this.style.transform = 'scale(1) rotate(0deg)';
+        });
+
+        // Hiệu ứng click cho các icon tình yêu
+        const loveIcons = document.querySelectorAll('.love-icon');
+        loveIcons.forEach(icon => {
+            icon.addEventListener('click', function() {
+                this.style.animation = 'none';
+                this.offsetHeight; // Trigger reflow
+                this.style.animation = 'loveBounce 0.6s ease-in-out 4';
+                
+                // Tạo hiệu ứng đặc biệt khi click icon
+                for(let i = 0; i < 8; i++) {
+                    setTimeout(() => createSparkle(), i * 80);
+                }
+                for(let i = 0; i < 5; i++) {
+                    setTimeout(() => createFloatingHeart(), i * 100);
+                }
+            });
+        });
+
+        // Hiệu ứng click cho icon trong message
+        const messageIcon = document.querySelector('.message::before');
+        if (messageIcon) {
+            document.querySelector('.message').addEventListener('click', function() {
+                for(let i = 0; i = 6; i++) {
+                    setTimeout(() => createSparkle(), i * 100);
+                }
+            });
+        }
+    </script>
+</body>
+</html>
